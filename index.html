@@ -335,7 +335,7 @@
         function resizeGameCanvas() {
             const rect = gameCanvas.parentElement.getBoundingClientRect();
             const availableWidth = Math.min(rect.width, 1000);
-            canvasW = Math.max(500, availableWidth);
+            canvasW = Math.max(800, availableWidth);
             canvasH = canvasW * 0.625;
             gameCanvas.width = canvasW;
             gameCanvas.height = canvasH;
@@ -410,7 +410,7 @@
         const SHOOT_EMOTION_COOLDOWN_MS = 550;
 
         let rows = 3, cols = 6;
-        let alienWidth = 80, alienHeight = 80;
+        let alienWidth = 60, alienHeight = 70;
         let alienSpacingX = 12, alienSpacingY = 12;
         let alienMoveDir = 1;
         let alienSpeed = 0.8;
